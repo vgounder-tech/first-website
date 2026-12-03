@@ -1,0 +1,5 @@
+remember to enter alt attribute to each image
+
+e.g. 
+
+<img src="placeholder_image_1.png" alt="Image of Person X">
